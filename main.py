@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "It's not sunscreen — it's a daylight pass. One bottle, and brunch is finally back on your calendar."
+LINE = "I got watered YESTERDAY and I'm already wilting — do you even love me, or am I just furniture with abandonment issues?"
 
 def main():
     os.makedirs("/output", exist_ok=True)
