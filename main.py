@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "Adulthood is realising nobody's going to tell you what to do — and somehow, that's the worst part."
+LINE = "Sorry I'm late — the bus was on time for once, which was so suspicious I waited for the next one just to restore order."
 
 def main():
     os.makedirs("/output", exist_ok=True)
