@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "Sorry I'm late, I was stuck in traffic — and by traffic, I mean my bed, which refused to let go."
+LINE = "It's not sunscreen — it's a daylight pass. One bottle, and brunch is finally back on your calendar."
 
 def main():
     os.makedirs("/output", exist_ok=True)
