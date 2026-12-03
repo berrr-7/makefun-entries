@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "I got watered YESTERDAY and I'm already wilting — do you even love me, or am I just furniture with abandonment issues?"
+LINE = "Adulthood is realising nobody's going to tell you what to do — and somehow, that's the worst part."
 
 def main():
     os.makedirs("/output", exist_ok=True)
